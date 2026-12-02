@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:ab7c39b19fb755935ce252d500e158eca99e3e1ef8032ab529e681c08ae6a045
+// hash:sha256:b7701e98bf508d43df3d7f7114c6754c24f628c38611f5f384737f70e5857789
 
 // capsule - primary-nwb-packaging-vr-foraging
 process capsule_primary_nwb_packaging_vr_foraging_2 {
@@ -101,7 +101,7 @@ process capsule_primary_qc_vr_foraging_1 {
 // capsule - aind-metadata-manager-capsule
 process capsule_aind_metadata_manager_capsule_6 {
 	tag 'capsule-8324994'
-	container "$REGISTRY_HOST/published/22261566-0b4f-42aa-bcaa-58efa55bf653:v6"
+	container "$REGISTRY_HOST/published/22261566-0b4f-42aa-bcaa-58efa55bf653:v9"
 
 	cpus 1
 	memory '7.5 GB'
@@ -131,9 +131,9 @@ process capsule_aind_metadata_manager_capsule_6 {
 
 	echo "[${task.tag}] cloning git repo..."
 	if [[ "\$(printf '%s\n' "2.20.0" "\$(git version | awk '{print \$3}')" | sort -V | head -n1)" = "2.20.0" ]]; then
-		git -c credential.helper= clone --filter=tree:0 --branch v6.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-8324994.git" capsule-repo
+		git -c credential.helper= clone --filter=tree:0 --branch v9.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-8324994.git" capsule-repo
 	else
-		git -c credential.helper= clone --branch v6.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-8324994.git" capsule-repo
+		git -c credential.helper= clone --branch v9.0 "https://\$GIT_ACCESS_TOKEN@\$GIT_HOST/capsule-8324994.git" capsule-repo
 	fi
 	mv capsule-repo/code capsule/code && ln -s \$PWD/capsule/code /code
 	rm -rf capsule-repo
