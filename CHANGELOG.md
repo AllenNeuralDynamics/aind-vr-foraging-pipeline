@@ -1,3 +1,12 @@
+# [0.16.0](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/compare/v0.15.0...v0.16.0) (2026-12-24)
+
+
+### Features
+
+* use latest released capsules ([#41](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/issues/41)) ([1eb68d9](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/commit/1eb68d997d8a5b815f0f51c9012e2c911de2e40f))
+
+
+
 # [0.15.0](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/compare/v0.14.0...v0.15.0) (2026-12-02)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * use latest released qc capsule ([#33](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/issues/33)) ([43a7bce](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/commit/43a7bce97a7a3ee02f7202b7cc7b9625b2607a11))
-
-
-
-# [0.11.0](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/compare/v0.10.0...v0.11.0) (2026-10-16)
-
-
-### Features
-
-* use latest released capsules and add automation capsule ([#30](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/issues/30)) ([b6b43a9](https://github.com/AllenNeuralDynamics/aind-vr-foraging-pipeline/commit/b6b43a9bf44326f9fec736f8405e00347826a227))
 
 
 
